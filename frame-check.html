@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Frame check · KPOP SPOTLOCK</title>
+<style>
+* {box-sizing:border-box}
+:root {color-scheme:dark;--lime:#c3ff69;--soft:#b2c9c1;--edge:#34534c;--mono:Consolas,Menlo,monospace}
+body {margin:0;background:#081d1a;color:#f4fbf7;font:16px/1.5 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main {width:min(900px,90%);margin:auto;padding:24px 0}
+header,.actions,.row {display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header {padding-bottom:18px;border-bottom:1px solid var(--edge);font-weight:800;letter-spacing:.06em;font-size:14px}
+header span,button {display:inline-flex;align-items:center;gap:10px}
+svg {width:26px;height:26px;stroke:var(--lime);fill:none;stroke-width:2}
+h1 {font-size:clamp(36px,6vw,60px);letter-spacing:-.055em;line-height:1.1;margin:34px 0 8px}
+p {color:var(--soft);margin:0}
+.fields {display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0}
+label {font-size:14px;font-weight:600;min-width:0}
+input,select,button,textarea {color:inherit;border:1px solid #719188;background:#102c27;border-radius:8px;font:inherit}
+input,select {width:100%;padding:12px;font:19px var(--mono);margin-top:8px;height:52px}
+select,button {cursor:pointer}
+button {font-weight:700;min-height:44px;padding:9px 16px}
+button:hover,select:hover,input:hover {border-color:var(--lime)}
+:focus-visible {outline:3px solid var(--lime);outline-offset:3px}
+[aria-invalid=true] {border-color:#ffae9c}
+#error {color:#ffae9c}
+section {background:#102e29;border:1px solid var(--edge);border-radius:16px;padding:clamp(14px,3.4vw,30px)}
+.row {display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+h2 {font-size:17px;margin:0}
+small {color:var(--soft);font-size:14px;display:block;margin-bottom:2px}
+code {font:clamp(18px,2.6vw,28px) var(--mono);display:block;letter-spacing:-.03em}
+#clip code,#clip b {color:var(--lime)}
+.ruler {background:repeating-linear-gradient(to right,#6d9186 0 1px,transparent 1px 2%) bottom/100% 10px no-repeat;position:relative;height:22px;border-top:1px solid #6d9186;margin:24px 0}
+#span {position:absolute;top:-3px;background:var(--lime);height:5px;min-width:1px}
+#span:before,#span:after {content:"";position:absolute;width:2px;height:25px;background:var(--lime)}
+#span:after {right:0}
+.actions {margin-top:22px;padding-top:20px;border-top:1px solid var(--edge)}
+.actions p,footer {color:var(--soft);font-size:14px}
+#copy {background:var(--lime);color:#10231d;border:0}
+#copy:hover {background:#d7ff9e}
+#copy svg {stroke:currentColor;width:19px;height:19px}
+textarea {width:100%;padding:10px;display:block;margin-top:10px;font:14px var(--mono)}
+#status {color:var(--lime);font-size:14px}
+#status:not(:empty) {margin-top:12px}
+footer {margin-top:20px}
+[hidden] {display:none!important}
+@media(max-width:760px){
+.fields {grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}
+label:first-child,.row>div:first-child {grid-column:1/-1}
+.row {grid-template-columns:1fr 1fr;gap:8px}
+.row>div:first-child {display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}
+.row>div:first-child small {margin:0}
+code {font-size:clamp(16px,4.6vw,24px)}
+.ruler {margin:18px 0}
+main {padding:14px 0}
+h1 {margin-top:20px}
+}
+@media(max-width:340px){.row {grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8V2h6m8 0h6v6m0 8v6h-6M8 22H2v-6"/><circle cx="12" cy="12" r="4"/></svg>KPOP SPOTLOCK</span>
+<button id="lang" lang="ko">한국어</button>
+</header>
+<h1 data-ko="프레임 구간 계산기">Frame check</h1>
+<p data-ko="영상 시작부터 경과한 초를 입력하세요. 시작 시각이 구간에 속하는 프레임을 계산합니다.">Enter elapsed seconds from the start of the clip. Frames count when their start time falls inside the range.</p>
+<div class="fields">
+<label><span data-ko="프레임 속도 (FPS)">Frame rate (fps)</span>
+<select id="fps">
+<option value="24000/1001">23.976</option><option>24</option><option>25</option>
+<option value="30000/1001" selected>29.97</option><option>30</option>
+<option value="48000/1001">47.952</option><option>48</option><option>50</option>
+<option value="60000/1001">59.94</option><option>60</option>
+<option>100</option><option value="120000/1001">119.88</option><option>120</option>
+</select></label>
+<label><span data-ko="시작 (초)">Start (s)</span><input id="start" inputmode="decimal" value="12.5" aria-describedby="error"></label>
+<label><span data-ko="끝 (초, 제외)">End (s, exclusive)</span><input id="end" inputmode="decimal" value="14" aria-describedby="error"></label>
+</div>
+<p id="error" role="alert"></p>
+<section id="result">
+<div id="ranges" aria-live="polite" aria-atomic="true">
+<div class="row" id="clip"></div>
+<div class="ruler" aria-hidden="true"><div id="span"></div></div>
+<div class="row" id="review"></div>
+</div>
+<div class="actions">
+<p id="basis"></p>
+<button id="copy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg><span data-ko="두 구간 복사">Copy both ranges</span></button>
+</div>
+<p role="status" id="status"></p>
+<textarea hidden readonly id="manual" rows="8" aria-labelledby="status"></textarea>
+</section>
+<footer data-ko="첫 프레임은 0번이며, 모든 끝 지점은 제외합니다. 논드롭 타임코드는 소수 FPS에서 실제 경과 시간과 차이가 납니다. 검토 범위는 앞뒤로 1초씩 늘리고 시작은 0초로 제한합니다. 영상의 실제 끝은 편집기에서 확인하세요.">
+Frames start at 0. All out points are exclusive. Non-drop timecode drifts from elapsed time at fractional rates. Review adds one second on each side, clamped at zero. Check the clip’s end in your editor.
+</footer>
+</main>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+let ko = false, summary = '';
+const tr = (en,kr) => ko ? kr : en;
+const scale = 1000000000n;
+function seconds(input) {
+  const value = input.value.trim().replace(',', '.');
+  const ok = /^(?:\d{1,7}(?:\.\d{0,9})?|\.\d{1,9})$/.test(value);
+  input.setAttribute('aria-invalid', !ok);
+  if (!ok) return null;
+  const [whole,decimal=''] = value.split('.');
+  return BigInt(whole)*scale + BigInt(decimal.padEnd(9,'0'));
+}
+function elapsed(t) {
+  return (t/scale).toString() + (t%scale ? '.'+String(t%scale).padStart(9,'0').replace(/0+$/,'') : '');
+}
+function timecode(frame, rate) {
+  const s = frame / rate;
+  return [s/3600n, s/60n%60n, s%60n, frame%rate]
+    .map((part,i) => String(part).padStart(i===3 && rate>100n ? 3 : 2,'0')).join(':');
+}
+function render() {
+  $('manual').hidden = $('result').hidden = true;
+  $('status').textContent = summary = '';
+  const a = seconds($('start')), b = seconds($('end'));
+  if (a===null || b===null) {
+    $('error').textContent = tr('Use positive seconds or zero, with up to 7 whole and 9 decimal digits.','0 이상의 초를 정수 7자리, 소수 9자리 이내로 입력하세요.');
+    return;
+  }
+  if (b<=a) {
+    $('end').setAttribute('aria-invalid','true');
+    $('error').textContent = tr('Enter an end time later than the start.','끝 시간을 시작 시간보다 크게 입력하세요.');
+    return;
+  }
+  $('error').textContent = '';
+  const rate = $('fps').value;
+  const [num, den=1n] = rate.split('/').map(BigInt);
+  const nominal = (num+den/2n)/den, divisor = den*scale;
+  // First frame whose start time is at or after the boundary. Both bounds use ceil.
+  const frame = t => (t*num+divisor-1n)/divisor;
+  const left = a>scale ? a-scale : 0n, right = b+scale;
+  const basis = rate + ' fps · ' + tr('Non-drop · Frame 0 origin','논드롭 · 0번부터 시작');
+  $('basis').textContent = basis;
+  function row(id,name,start,end) {
+    const first = frame(start), out = frame(end), count = out-first;
+    const node = $(id);
+    const amount = ko ? count+'프레임' : count+(count===1n?' frame':' frames');
+    const labels = [tr('In','시작'),tr('Out (excl.)','끝 (제외)')];
+    const times = [first,out].map(n => timecode(n,nominal));
+    node.innerHTML = '<div><h2>'+name+'</h2><small><b>'+amount+'</b></small></div>' +
+      [first,out].map((n,i) => '<div><small>'+labels[i]+' · #'+n+'</small><code>'+times[i]+'</code></div>').join('');
+    return name+' ['+elapsed(start)+', '+elapsed(end)+') s · '+amount+'\n'+
+      [first,out].map((n,i) => labels[i]+' #'+n+' '+times[i]).join(' → ');
+  }
+  summary = ['KPOP SPOTLOCK · '+basis,row('clip',tr('Selection','선택 구간'),a,b),
+    row('review',tr('Review ±1 s','검토 ±1초'),left,right)].join('\n');
+  $('span').style.left = Number(a-left)/Number(right-left)*100+'%';
+  $('span').style.width = Number(b-a)/Number(right-left)*100+'%';
+  $('result').hidden = false;
+}
+$('lang').onclick = () => {
+  ko = !ko;
+  document.documentElement.lang = tr('en','ko');
+  $('lang').lang = tr('ko','en');
+  $('lang').textContent = tr('한국어','English');
+  document.querySelectorAll('[data-ko]').forEach(node => {
+    if (!node.dataset.en) node.dataset.en = node.textContent.trim();
+    node.textContent = tr(node.dataset.en,node.dataset.ko);
+  });
+  document.title = document.querySelector('h1').textContent+' · KPOP SPOTLOCK';
+  render();
+};
+$('copy').onclick = async () => {
+  const text = summary;
+  if (!text) return;
+  try {
+    await navigator.clipboard.writeText(text);
+    if (text===summary) {
+      $('manual').hidden = true;
+      $('status').textContent = tr('Both ranges copied.','두 구간을 복사했습니다.');
+    }
+  } catch {
+    if (text!==summary) return;
+    $('status').textContent = tr('Clipboard unavailable. Copy the selected text below.','자동 복사가 차단되었습니다. 아래 선택된 내용을 복사하세요.');
+    $('manual').value = text;
+    $('manual').hidden = false;
+    $('manual').focus();
+    $('manual').select();
+  }
+};
+for (const id of ['fps','start','end']) $(id).addEventListener('input',render);
+render();
+</script>
+</body>
+</html>
