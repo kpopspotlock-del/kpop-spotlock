@@ -1,11 +1,15 @@
 # KPOP SPOTLOCK
 **Lose the spot. Keep the take.** &nbsp; · &nbsp; [한국어](README.ko.md)
 
-[Compare the same frame on the official site](https://kpop-spotlock.pages.dev/?lang=en) &nbsp; · &nbsp; [Watch the 60-second film in English](https://kpop-spotlock.pages.dev/product-en.mp4) &nbsp; · &nbsp; [한국어 영상](https://kpop-spotlock.pages.dev/product-ko.mp4) &nbsp; · &nbsp; [Frame calculator](#check-an-edit-range)
+[Compare the same frame on the official site](https://kpop-spotlock.pages.dev/?lang=en#compare) &nbsp; · &nbsp; [Watch the 20-second reel](https://kpop-spotlock.pages.dev/reel.mp4) &nbsp; · &nbsp; [Frame calculator](#check-an-edit-range)
 
-<p align="center"><img src="scan.gif" width="294" alt="Scan comparison of one red blemish on an AI-generated adult's cheek, before and after a local correction"></p>
+<p align="center"><a href="https://kpop-spotlock.pages.dev/reel.mp4"><img src="https://kpop-spotlock.pages.dev/reel.jpg" width="340" alt="An AI-generated adult model before retouching. Open the reel to see five before-and-after shots."></a></p>
 
-**[Get the skill · US$7/month](https://kpop-spotlock.pages.dev/?lang=en#pricing)** · Windows x64 · Codex or Claude Code
+The reel features five AI-generated adult models. We refined skin texture and shading by hand for the demo. Results from the skill alone may differ.
+
+**[Subscribe for US$7/month or US$40/year](https://kpop-spotlock.pages.dev/?lang=en#pricing)** · Plus applicable taxes · Renews automatically until canceled
+
+Install the Windows x64 skill in your own Codex or Claude Code workspace.
 
 Start with a continuous close-up. When the performer turns, you want the correction to follow the blemish while the light moves across their cheek. Give your assistant the local clip path and ask it to use KPOP SPOTLOCK.
 
@@ -25,15 +29,15 @@ For best results, start with a clear frontal view of both eyes and one red cheek
 
 At 24 fps, an edit from 12.0 s to just before 14.0 s covers frames **288–335**. Review **264–359**. Frame numbers start at zero. The timecode display is non-drop. With fractional rates, elapsed seconds and timecode labels can diverge.
 
-## Try a frame review
+## Review the 20-second reel
 
-Both films show a single four-second shot of a synthetic adult model. A local edit made with an assistant and shot-specific code follows one spot over 96 frames. The animated scan illustrates the transition. The film is an edited demonstration.
+Each four-second shot moves from the original to the retouched version. To check texture without motion, [compare the same frame](https://kpop-spotlock.pages.dev/?lang=en#compare).
 
 | Look here | Review question |
 | --- | --- |
-| 00:04–00:08 | Does the edited area keep detail at the same magnification? |
-| 00:34–00:42 | Does the correction move with the cheek during the turn? |
-| 00:42–00:50 | Compare the surrounding texture and highlight. Does either jump? |
+| 00:00–00:04 | Can you see skin texture where the spot was? |
+| 00:04–00:12 | In the next two shots, does the correction follow the cheek as the face moves? |
+| 00:12–00:20 | Do the highlights or skin tone jump in either of the final shots? |
 
 For a shot with a microphone or hand crossing the face, compare the last clear frame with the first clear frame after the obstruction. Ask for a timecoded review if the target becomes uncertain. The sample above does not test occlusion or multiple faces.
 
@@ -44,6 +48,19 @@ For a shot with a microphone or hand crossing the face, compare the last clear f
 3. Enter the key only in the activation window. First use downloads about 202 MB of components. Processing runs on your Windows PC. License checks require internet access.
 4. Watch the review MP4 and check any flagged frames. To adjust a result from the same version, try “Keep 65% of the correction from second 1 up to second 2. Save a new review MP4.”
 
-**US$7 per month** for one editor using one Windows account on one PC. You can use both apps. No free trial. AI service costs are separate. Cancel in Polar before renewal to stop the next charge. Access lasts through the paid period, then new edits stop. [Updates and email preferences](https://kpop-spotlock.pages.dev/?lang=en#updates)
+## Pricing and subscription management
+
+One editor can use both apps under the same Windows account on one PC. No free trial. AI service costs are separate.
+
+| Billing cycle | Price before tax | South Korean consumer example including VAT |
+| --- | ---: | ---: |
+| Monthly | US$7 | US$7.70 |
+| Yearly | US$40 | US$44 |
+
+Your subscription renews automatically each month or year until you cancel. Applicable taxes vary by location and tax status. Check the total at checkout.
+
+[Manage or cancel in Polar](https://polar.sh/kpop-spotlock/portal) with your purchase email before the next billing date to stop renewal. You can keep using the skill through the paid period. Once it expires, new edits are blocked and your existing exports stay on your PC.
+
+[Updates and email preferences](https://kpop-spotlock.pages.dev/?lang=en#updates)
 
 Please keep client footage, personal details and access keys out of public issues. [Product questions](mailto:kpopspotlock@gmail.com)
