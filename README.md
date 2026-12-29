@@ -5,11 +5,17 @@
 
 <p align="center"><img src="scan.gif" width="294" alt="Scan comparison of one red blemish on an AI-generated adult's cheek, before and after a local correction"></p>
 
-A performer turns towards the lens. The highlight moves. How do you tell an editing assistant to follow a single blemish and leave everything else alone?
+**[Get the skill · US$7/month](https://kpop-spotlock.pages.dev/?lang=en#pricing)** · Windows x64 · Codex or Claude Code
 
-> Remove only the red spot on the performer’s right cheek. Keep the cheek highlight, skin texture and expression. Leave the neck untouched. Flag any frame where the target is unclear.
+Start with a continuous close-up. When the performer turns, you want the correction to follow the blemish while the light moves across their cheek. Give your assistant the local clip path and ask it to use KPOP SPOTLOCK.
 
-KPOP SPOTLOCK is a video retouching skill for AI assistants. This repository contains the demo, a review exercise and a small offline tool for editors.
+> Remove the red pimple on the person’s right cheek.
+
+Choose the performer’s own right or left. If two faces are clearly separated, specify both the person and the cheek.
+
+> Remove the red pimple on the right cheek of the person on the left.
+
+For best results, start with a clear frontal view of both eyes and one red cheek blemish. Check [supported MP4 and MOV formats](https://kpop-spotlock.pages.dev/?lang=en#format) before subscribing. This public repository contains the demo and frame calculator. Subscribers get the skill through Polar.
 
 ## Check an edit range
 
@@ -33,8 +39,11 @@ For a shot with a microphone or hand crossing the face, compare the last clear f
 
 ## Using the skill
 
-Unzip the paid package into a private project and add its `kpop-spotlock` folder to the skills directory for your assistant. The film shows examples for Codex and Claude Code. Request an edit by describing the target and protected areas. Check the review copy before approving a master.
+1. Once access is active, sign in to the [Polar customer portal](https://polar.sh/kpop-spotlock/portal) with your purchase email. Get the ZIP and your license key.
+2. Unzip the package in a private project. Put the `kpop-spotlock` folder in `.agents/skills/` for Codex or `.claude/skills/` for Claude Code. Open a new chat with local file access and script execution enabled.
+3. Enter the key only in the activation window. First use downloads about 202 MB of components. Processing runs on your Windows PC. License checks require internet access.
+4. Watch the review MP4 and check any flagged frames. To adjust a result from the same version, try “Keep 65% of the correction from second 1 up to second 2. Save a new review MP4.”
 
-A rendered MP4 requires file access, code execution and compatible video tools. Text-only chat can provide an edit brief and a checklist. The skill consists of four Markdown files and is distributed separately. **Planned price US$7/month** for one editor. Checkout is closed. AI and video tool costs are separate.
+**US$7 per month** for one editor using one Windows account on one PC. You can use both apps. No free trial. AI service costs are separate. Cancel in Polar before renewal to stop the next charge. Access lasts through the paid period, then new edits stop. [Updates and email preferences](https://kpop-spotlock.pages.dev/?lang=en#updates)
 
 Please keep client footage, personal details and access keys out of public issues. [Product questions](mailto:kpopspotlock@gmail.com)
