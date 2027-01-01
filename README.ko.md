@@ -5,9 +5,13 @@
 
 <p align="center"><a href="https://kpop-spotlock.pages.dev/reel.mp4"><img src="https://kpop-spotlock.pages.dev/reel.jpg" width="340" alt="가상 성인 모델의 볼 잡티 보정 전 장면. 클릭하면 다섯 명의 전후 비교 영상이 열립니다."></a></p>
 
-시연에는 AI로 만든 가상 성인 모델 5명이 등장합니다. 소개 영상용으로 피부결과 명암을 추가로 다듬어 실제 스킬 실행 결과와 차이가 있습니다.
+**고개를 돌릴 때 오른쪽 볼을 따라가 보세요.** 붉은 잡티 한 점이 보이는 연속 클로즈업으로 시작하세요.
 
-**[구독하기 · 월 US$7 / 연 US$40](https://kpop-spotlock.pages.dev/?lang=ko#pricing)** · 부가세 별도 · 해지 전까지 자동 갱신
+> 인물 기준 오른쪽 볼의 붉은 뾰루지 한 개만 지워줘.
+
+AI로 만든 성인 모델 5명의 시연입니다. 첫 장면은 수작업으로 마무리했고, 2~5번은 8.6.0에서 좌표 지정 없이 자동 보정했습니다. 현재 Windows 배포판은 **8.7.5**입니다. 결과는 영상에 따라 달라집니다.
+
+**[구독하기 · 월 US$7 / 연 US$40](https://kpop-spotlock.pages.dev/?lang=ko&utm_source=github&utm_medium=readme&utm_campaign=first10#pricing)** · 부가세 별도 · 해지 전까지 자동 갱신
 
 본인의 Codex 또는 Claude Code에 설치하는 Windows x64용 스킬입니다.
 
