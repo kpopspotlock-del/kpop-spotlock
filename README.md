@@ -5,9 +5,13 @@
 
 <p align="center"><a href="https://kpop-spotlock.pages.dev/reel.mp4"><img src="https://kpop-spotlock.pages.dev/reel.jpg" width="340" alt="An AI-generated adult model before retouching. Open the reel to see five before-and-after shots."></a></p>
 
-The reel features five AI-generated adult models. We refined skin texture and shading by hand for the demo. Results from the skill alone may differ.
+**Watch the cheek as the face turns.** Try this prompt on a continuous close-up with one visible red spot.
 
-**[Subscribe for US$7/month or US$40/year](https://kpop-spotlock.pages.dev/?lang=en#pricing)** · Plus applicable taxes · Renews automatically until canceled
+> Remove only the red pimple on the right cheek of the subject.
+
+The five adult models are AI-generated. Shot 1 includes hand finishing. In shots 2–5, v8.6.0 located and retouched each spot without manual coordinates. The current Windows download is **8.7.5**. Results vary by clip.
+
+**[Subscribe for US$7/month or US$40/year](https://kpop-spotlock.pages.dev/?lang=en&utm_source=github&utm_medium=readme&utm_campaign=first10#pricing)** · Plus applicable taxes · Renews automatically until canceled
 
 Install the Windows x64 skill in your own Codex or Claude Code workspace.
 
