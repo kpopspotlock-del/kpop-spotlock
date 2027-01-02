@@ -1,6 +1,12 @@
 # KPOP SPOTLOCK
 **Lose the spot. Keep the take.** &nbsp; · &nbsp; [한국어](README.ko.md)
 
+**[Watch Golden Hour · 30s MP4](https://github.com/kpopspotlock-del/kpop-spotlock/raw/refs/heads/main/demos/SPOTLOCK_07_EN.mp4)** · [All seven English demos](#seven-english-demos) · [Install the skill](#using-the-skill)
+
+<a href="https://github.com/kpopspotlock-del/kpop-spotlock/raw/refs/heads/main/demos/SPOTLOCK_07_EN.mp4"><img src="demos/golden-hour.jpg" width="230" alt="Golden Hour. Look under the performer’s right eye at 19 seconds."></a>
+
+One detail keeps pulling your eye. Watch the shot open up, then compare the light under her eye at **0:23**. AI-generated scene, retouched with a development build. See the [demo notes](#seven-english-demos) before buying.
+
 [Compare the same frame on the official site](https://kpop-spotlock.pages.dev/?lang=en#compare) &nbsp; · &nbsp; [Watch the 20-second reel](https://kpop-spotlock.pages.dev/reel.mp4) &nbsp; · &nbsp; [Frame calculator](#check-an-edit-range)
 
 <p align="center"><a href="https://kpop-spotlock.pages.dev/reel.mp4"><img src="https://kpop-spotlock.pages.dev/reel.jpg" width="340" alt="An AI-generated adult model before retouching. Open the reel to see five before-and-after shots."></a></p>
@@ -24,6 +30,24 @@ Choose the performer’s own right or left. If two faces are clearly separated, 
 > Remove the red pimple on the right cheek of the person on the left.
 
 For best results, start with a clear frontal view of both eyes and one red cheek blemish. Check [supported MP4 and MOV formats](https://kpop-spotlock.pages.dev/?lang=en#format) before subscribing. This public repository contains the demo and frame calculator. Subscribers get the skill through Polar.
+
+## Seven English demos
+
+Open an English MP4 to watch or download it. These are edited demonstrations using AI-generated performers. We selected the shots, marked the target and edited the reveal. The comparisons include SPOTLOCK development work and may include hand finishing. They do not establish one-pass performance or live model execution. For the shipping skill, start with one visible red cheek blemish. Results depend on the shot.
+
+**Windows x64 · Codex or Claude Code · [Check compatibility](https://kpop-spotlock.pages.dev/?lang=en#format)**
+
+The plan links open Polar checkout. US$7 monthly or US$40 yearly, plus applicable tax. Auto-renews until canceled. No free trial. AI service fees are separate. [Manage your subscription](https://polar.sh/kpop-spotlock/portal).
+
+| Watch MP4 | What to look for | Subscribe |
+| --- | --- | --- |
+| [01 · One spot, one take](https://github.com/kpopspotlock-del/kpop-spotlock/raw/refs/heads/main/demos/SPOTLOCK_01_EN.mp4) | Start here for a ten-second comparison. | [Monthly](https://buy.polar.sh/polar_cl_9cSCgFrDq4JKiG2LdU22OMZcQkso7ZPJHlpv02JG8jo?utm_source=github&utm_medium=organic&utm_campaign=first10&utm_content=en01) · [Yearly](https://buy.polar.sh/polar_cl_TkuI5WfmQvXgn7yi8NTlQoZOr31VPRzNELvH93IXoR8?utm_source=github&utm_medium=organic&utm_campaign=first10&utm_content=en01) |
+| [02 · Under the eye](https://github.com/kpopspotlock-del/kpop-spotlock/raw/refs/heads/main/demos/SPOTLOCK_02_EN.mp4) | See how the edit reads when the framing opens up. | [Monthly](https://buy.polar.sh/polar_cl_9cSCgFrDq4JKiG2LdU22OMZcQkso7ZPJHlpv02JG8jo?utm_source=github&utm_medium=organic&utm_campaign=first10&utm_content=en02) · [Yearly](https://buy.polar.sh/polar_cl_TkuI5WfmQvXgn7yi8NTlQoZOr31VPRzNELvH93IXoR8?utm_source=github&utm_medium=organic&utm_campaign=first10&utm_content=en02) |
+| [03 · After the grade](https://github.com/kpopspotlock-del/kpop-spotlock/raw/refs/heads/main/demos/SPOTLOCK_03_EN.mp4) | At 0:21, compare three close-ups. | [Monthly](https://buy.polar.sh/polar_cl_9cSCgFrDq4JKiG2LdU22OMZcQkso7ZPJHlpv02JG8jo?utm_source=github&utm_medium=organic&utm_campaign=first10&utm_content=en03) · [Yearly](https://buy.polar.sh/polar_cl_TkuI5WfmQvXgn7yi8NTlQoZOr31VPRzNELvH93IXoR8?utm_source=github&utm_medium=organic&utm_campaign=first10&utm_content=en03) |
+| [04 · Three kinds of light](https://github.com/kpopspotlock-del/kpop-spotlock/raw/refs/heads/main/demos/SPOTLOCK_04_EN.mp4) | At 0:21, compare stage, window and gallery light. | [Monthly](https://buy.polar.sh/polar_cl_9cSCgFrDq4JKiG2LdU22OMZcQkso7ZPJHlpv02JG8jo?utm_source=github&utm_medium=organic&utm_campaign=first10&utm_content=en04) · [Yearly](https://buy.polar.sh/polar_cl_TkuI5WfmQvXgn7yi8NTlQoZOr31VPRzNELvH93IXoR8?utm_source=github&utm_medium=organic&utm_campaign=first10&utm_content=en04) |
+| [05 · The smile](https://github.com/kpopspotlock-del/kpop-spotlock/raw/refs/heads/main/demos/SPOTLOCK_05_EN.mp4) | At 0:16, watch the same smile in both views. | [Monthly](https://buy.polar.sh/polar_cl_9cSCgFrDq4JKiG2LdU22OMZcQkso7ZPJHlpv02JG8jo?utm_source=github&utm_medium=organic&utm_campaign=first10&utm_content=en05) · [Yearly](https://buy.polar.sh/polar_cl_TkuI5WfmQvXgn7yi8NTlQoZOr31VPRzNELvH93IXoR8?utm_source=github&utm_medium=organic&utm_campaign=first10&utm_content=en05) |
+| [06 · The moving highlight](https://github.com/kpopspotlock-del/kpop-spotlock/raw/refs/heads/main/demos/SPOTLOCK_06_EN.mp4) | At 0:06, follow the light on his right cheek. | [Monthly](https://buy.polar.sh/polar_cl_9cSCgFrDq4JKiG2LdU22OMZcQkso7ZPJHlpv02JG8jo?utm_source=github&utm_medium=organic&utm_campaign=first10&utm_content=en06) · [Yearly](https://buy.polar.sh/polar_cl_TkuI5WfmQvXgn7yi8NTlQoZOr31VPRzNELvH93IXoR8?utm_source=github&utm_medium=organic&utm_campaign=first10&utm_content=en06) |
+| [07 · Golden Hour](https://github.com/kpopspotlock-del/kpop-spotlock/raw/refs/heads/main/demos/SPOTLOCK_07_EN.mp4) | At 0:19, find the spot under her right eye. At 0:23, compare the two moving views. | [Monthly](https://buy.polar.sh/polar_cl_9cSCgFrDq4JKiG2LdU22OMZcQkso7ZPJHlpv02JG8jo?utm_source=github&utm_medium=organic&utm_campaign=first10&utm_content=en07) · [Yearly](https://buy.polar.sh/polar_cl_TkuI5WfmQvXgn7yi8NTlQoZOr31VPRzNELvH93IXoR8?utm_source=github&utm_medium=organic&utm_campaign=first10&utm_content=en07) |
 
 ## Check an edit range
 
